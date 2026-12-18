@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+# Ex. No.6.1 - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 18/12/26
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -44,9 +44,11 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
-
-### Name:
-### Register Number:
+<img width="2688" height="1512" alt="EXP 6 1 P3" src="https://github.com/user-attachments/assets/0194eb15-cfcd-48dc-8dae-ee8aaeefa8b4" />
+<img width="2688" height="1512" alt="EXP 6 1 P2" src="https://github.com/user-attachments/assets/d90e09fd-fa59-4eaa-a804-1e2b409ceb27" />
+<img width="2688" height="1512" alt="EXP 6 1 P1" src="https://github.com/user-attachments/assets/a3f5ba0b-60f7-4eff-b4df-39f5dbe1ac4f" />
+### Name:ANEESH R
+### Register Number: 26019673
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
